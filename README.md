@@ -5,8 +5,8 @@ Implementare in C a unui obiect de sincronizare tip **monitor** pentru procese s
 ## Structura
 
 - `monitor/monitor.h`, `monitor/monitor.c` : API-ul monitorului (`create`, `open`, `close`, `destroy`, `enter`, `leave`, `wait`, `signal`, `broadcast`, `name`, `num_conds`)
-- `demos/demo1.c` – demo 1
-- `demos/demo2.c` – demo 2
+- `demos/demo1.c` : demo 1
+- `demos/demo2.c` : demo 2
 
 ## Compilare și rulare
 
